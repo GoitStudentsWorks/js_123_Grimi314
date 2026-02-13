@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/Project_CTRL-ALT-ELITE/",
+    "build": "vite build --base=/js_123_Grimi314/",
     "preview": "vite preview"
   },
   "devDependencies": {
