@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArtistHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Epilogue:wght@700&display=swap"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Epilogue:wght@700&display=swap"
+      />
+    </noscript>
+    <script type="module" crossorigin src="/js_123_Grimi314/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/js_123_Grimi314/assets/vendor-C97g7yHx.js">
+    <link rel="stylesheet" crossorigin href="/js_123_Grimi314/assets/vendor-COwsy_qA.css">
+    <link rel="stylesheet" crossorigin href="/js_123_Grimi314/assets/index-BK0DIE2G.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <nav class="header-nav-page">
+      <a
+        href="https://grimi314.github.io/Project_CTRL-ALT-ELITE/"
+        class="header-logo-link"
+        aria-label="Go to homepage"
+      >
+        <svg class="icon header-icon-logo">
+          <use xlink:href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-Company-Logo"></use>
+        </svg>
+      </a>
+      <ul class="header-nav-list">
+        <li class="header-nav-item">
+          <a href="#artists" class="header-link-nav">Artists</a>
+        </li>
+        <li class="header-nav-item">
+          <a href="#about-us" class="header-link-nav">About Us</a>
+        </li>
+        <li class="header-nav-item">
+          <a href="#feedbacks" class="header-link-nav">Reviews</a>
+        </li>
+      </ul>
+    </nav>
+    <button
+      class="header-burger-btn"
+      type="button"
+      aria-label="Open mobile menu"
+    >
+      <svg class="icon header-icon-burger" width="16" height="12">
+        <use xlink:href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-burger"></use>
+      </svg>
+    </button>
+  </div>
+
+  <div class="mobile-menu">
+    <div class="mobile-menu-header">
+      <a
+        href="https://grimi314.github.io/Project_CTRL-ALT-ELITE/"
+        class="header-logo-link"
+        aria-label="Go to homepage"
+      >
+        <svg class="icon header-icon-logo">
+          <use xlink:href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-Company-Logo"></use>
+        </svg>
+      </a>
+      <button
+        class="mobile-menu-close-btn"
+        type="button"
+        aria-label="Close mobile menu"
+      >
+        <svg class="icon header-icon-close" width="12" height="12">
+          <use xlink:href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-close"></use>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-menu-nav">
+      <ul class="mobile-menu-list">
+        <li class="mobile-menu-item">
+          <a href="#artists" class="mobile-menu-link">Artists</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#about-us" class="mobile-menu-link">About Us</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#feedbacks" class="mobile-menu-link">Reviews</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <main>
+      <section class="hero" id="home">
+    <div class="gradient"></div>
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">Discover Your Next Favorite Artist Today</h1>
+      <h2 class="hero-subtitle">
+        Dive into a world of music discoveries with ArtistsHub – your personal
+        guide to the boundless universe of sound. Explore, filter, and learn
+        about your favorite artists all in one place.
+      </h2>
+      <a href="#artists" class="hero-btn-nav">
+        Explore Artists
+        <svg class="hero-btn-nav-icon" width="15" height="20">
+          <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-triangel"></use>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-content-img"></div>
+  </div>
+</section>
+
+        <section id="artists" class="div-section-wrapper">
+<div class="container">
+    <div class="artists-section">
+      <h2 class="artists-title">Artists</h2>
+      <p class="artists-subtitle">Explore Your New Favorite Artists</p>
+      <div class="artists-cards-wrapper">
+        <ul class="artists-list"></ul>
+      </div>
+      <div class="artists-load-more-btn-wrapper">
+        <div class="loader-and-btn-wrapper">
+          <span class="loader is-hidden" data-artists-loader></span>
+        </div>
+        <button class="artists-load-more-btn">
+          Load More
+          <svg class="scroll-down-icon" width="24" height="24">
+            <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-arrof-down"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+</div>
+
+</section>
+
+      <div class="container">
+  <div class="backdrop is-hidden" data-modal>
+    <div class="modal">
+      <button class="modal-close" data-modal-close>
+        <svg class="close-svg" width="14" height="14">
+          <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-close-button"></use>
+        </svg>
+      </button>
+
+      <span class="loader is-hidden" data-modal-loader></span>
+
+      <div class="js-modal-content"></div>
+    </div>
+  </div>
+  <template class="modal-template">
+    <div>
+      <h2 data-artist-title class="section-modal-title">Artist name</h2>
+
+      <div class="wrapper-desctope-view">
+        <img
+          data-section-modal-img
+          src=""
+          alt="artist image"
+          class="section-modal-img"
+        />
+
+        <div class="wrapper-desctope-view-description">
+          <div class="section-modal-wrapper-text">
+            <div class="section-modal-wrapper-text-description">
+              <div
+                class="section-modal-text-container section-modal-text-container-params"
+              >
+                <h3 class="section-modal-text-container-title">Years active</h3>
+                <p data-years class="section-modal-text-container-text"></p>
+              </div>
+
+              <div
+                class="section-modal-text-container section-modal-text-container-params"
+              >
+                <h3 class="section-modal-text-container-title">Sex</h3>
+                <p data-sex class="section-modal-text-container-text"></p>
+              </div>
+
+              <div
+                class="section-modal-text-container section-modal-text-container-params"
+              >
+                <h3 class="section-modal-text-container-title">Members</h3>
+                <p data-members class="section-modal-text-container-text"></p>
+              </div>
+
+              <div
+                class="section-modal-text-container section-modal-text-container-params"
+              >
+                <h3 class="section-modal-text-container-title">Country</h3>
+                <p data-country class="section-modal-text-container-text"></p>
+              </div>
+            </div>
+
+            <div class="section-modal-text-container">
+              <h3 class="section-modal-text-container-title">Biography</h3>
+              <p data-biography class="section-modal-text-biography"></p>
+            </div>
+          </div>
+
+          <div data-genres class="section-modal-wrapper-genres"></div>
+        </div>
+      </div>
+
+      <h2 class="section-modal-abums-title">Albums</h2>
+
+      <div data-albums-wrapper class="section-modal-albums-wrapper"></div>
+    </div>
+  </template>
+</div>
+
+      <section class="about-section" id="about-us">
+  <div class="container">
+    <div class="about-container">
+      <div class="about-team-photo">
+        <picture>
+          <source
+            media="(min-width: 1440px)"
+            srcset="/js_123_Grimi314/assets/team-BCW2QL63.webp 1x, /js_123_Grimi314/assets/team@2x-_N7cH4s-.webp 2x"
+            type="image/webp"
+          />
+
+          <source
+            media="(min-width: 768px)"
+            srcset="/js_123_Grimi314/assets/team-tablet-CAR6Vq88.webp 1x, /js_123_Grimi314/assets/team-tablet@2x-DOiS8FWa.webp 2x"
+            type="image/webp"
+          />
+
+          <source
+            media="(max-width: 767px)"
+            srcset="/js_123_Grimi314/assets/team-mob-jfwCFjrA.webp 1x, /js_123_Grimi314/assets/team-mob@2x-Dgvs33E1.webp 2x"
+            type="image/webp"
+          />
+
+          <img
+            src="/js_123_Grimi314/assets/team-BCW2QL63.webp"
+            alt="Team photo"
+            class="team-photo"
+            loading="lazy"
+          />
+        </picture>
+      </div>
+
+      <div class="about-div-logo">
+        <div class="about-logo-wrapper">
+          <svg class="icon-logo-icon" width="64" height="64">
+            <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-logo-icon"></use>
+          </svg>
+        </div>
+        <h2 class="about-section-title">About ArtistsHub</h2>
+        <p class="about-mission-text">
+          At ArtistsHub, our mission is to connect music lovers with the artists
+          they adore. We strive to create a vibrant community where discovering
+          new music is as enjoyable as listening to it.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section-feedback" id="feedbacks">
+  <div class="container">
+    <h2 class="feedbacks-title">Feedbacks our visitors</h2>
+
+    <div class="swiper mySwiper">
+      <div class="loader-wrapper"><span class="loader" data-modal-loader></span></div>
+      <div class="swiper-wrapper">
+      </div>
+      <button class="swiper-button next">
+        <svg class="arrow-svg" width="14" height="14">
+          <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-right-arrow-swiper"></use>
+        </svg>
+      </button>
+      <button class="swiper-button prev">
+        <svg class="arrow-svg" width="14" height="14">
+          <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-left-arrow-swiper"></use>
+        </svg>
+      </button>
+      <div class="swiper-pagination"></div>
+    </div>
+
+   
+
+    <button class="button-section-feedbacks" data-modal-open>Leave feedback</button>
+  </div>
+</section>
+
+      <div class="feedbacks-modal is-hidden" data-modal-feedback>
+    <div class="feedback-container-modal ">
+        <button type="button" class="feedbacks-modal-btn">
+           <svg class="modal-icon" width="15" height="15">
+            <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-close"></use>
+          </svg>
+        </button>
+        <p class="feedbacks-modal-text">Submit feedback</p> 
+        <form class="feedbacks-modal-form">
+            <div class="">
+                <label for="user-name" class="feedback-modal-label-input">Name</label>
+                <input class="feedback-modal-input" id="user-name" name="name" required placeholder="Emily" minLength="2" maxLength="16" >
+            </div>
+            <div class="feedback-modal-div">
+                <label class="feedback-modal-label">Message</label>
+                <textarea placeholder="Type your message..." minLength="10" maxLength="512" name="message" required class="feedback-modal-textarea"></textarea>
+            </div>
+                <div class="feedback-modal-stars">
+                  <input type="radio" id="star5" name="rating" required value="5" />
+                    <label for="star5" title="5 stars">
+                      <svg class="icon-modal-star" width="31" height="29">
+                        <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-star"></use>
+                      </svg>
+                    </label>
+                  <input type="radio" id="star4" name="rating" value="4" />
+                  <label for="star4" title="4 stars">
+                    <svg class="icon-modal-star" width="31" height="29">
+                      <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-star"></use>
+                    </svg>
+                  </label>
+                    <input type="radio" id="star3" name="rating" value="3" />
+                  <label for="star3" title="3 stars">
+                    <svg class="icon-modal-star" width="31" height="29">
+                      <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-star"></use>
+                    </svg>
+                  </label>
+                    <input type="radio" id="star2" name="rating" value="2" />
+                      <label for="star2" title="2 stars">
+                        <svg class="icon-modal-star" width="31" height="29">
+                          <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-star"></use>
+                        </svg>
+                      </label>
+                        <input type="radio" id="star1" name="rating" value="1" />
+                          <label for="star1" title="1 star">
+                            <svg class="icon-modal-star" width="31" height="29">
+                              <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-star"></use>
+                            </svg>
+                          </label>
+                        </div>
+                      <button type="submit" class="feedback-modal-submit">Submit</button>
+                    </form>
+                  </div>
+                </div>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="footer-container">
+      <nav class="footer-nav">
+        <a href="./index.html" class="footer-logo" aria-label="ArtistsHub home">
+          <svg class="logo-icon">
+            <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-logo"></use>
+          </svg>
+        </a>
+
+        <ul class="footer-nav-list">
+          <li class="footer-nav-item">
+            <a class="footer-nav-link" href="#artists">Artists</a>
+          </li>
+          <li class="footer-nav-item">
+            <a class="footer-nav-link" href="#about">About us</a>
+          </li>
+          <li class="footer-nav-item">
+            <a class="footer-nav-link" href="#reviews">Reviews</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="footer-bottom">
+        <ul class="footer-soc-list">
+          <li class="footer-soc-item">
+            <a
+              class="footer-soc-link"
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <svg class="footer-soc-icon">
+                <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-Instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="footer-soc-item">
+            <a
+              class="footer-soc-link"
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <svg class="footer-soc-icon">
+                <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-Facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="footer-soc-item">
+            <a
+              class="footer-soc-link"
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+            >
+              <svg class="footer-soc-icon">
+                <use href="/js_123_Grimi314/assets/icon-Bk7T_pYb.svg#icon-Youtube"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+        <p class="footer-copy">&copy; 2026 ArtistsHub. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  </body>
+</html>
